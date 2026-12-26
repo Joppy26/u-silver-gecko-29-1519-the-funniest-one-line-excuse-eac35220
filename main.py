@@ -4,7 +4,8 @@
 import os
 from pathlib import Path
 
-ENTRY = "Sorry, I wasn't asleep, my brain filed this under 'could've been an email' and went into sleep mode."
+ENTRY = "Sorry, I wasn't asleep. My brain read the agenda, filed it under 'could've been an email,' and logged me out."
+assert "\n" not in ENTRY and len(ENTRY) <= 160
 
 
 def main() -> None:
